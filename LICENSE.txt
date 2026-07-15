@@ -1,0 +1,21 @@
+Copyright (c) 2026 Kwassui Women's University All rights reserved.
+
+[日本語表記]
+本リポジトリに含まれるすべてのソースコード、画像、および関連ファイル（以下「本作品」）の著作権は、制作者に帰属します。
+
+以下の行為を厳格に禁止します：
+・制作者の許可なく、本作品の全部または一部を複製、改変、再配布、公開すること。
+・学校の課題、商業、個人を問わず、あらゆる目的で無断利用すること。
+
+本作品を参考にする、または利用することを希望する場合は、事前に必ず以下の連絡先までご連絡ください。
+
+連絡先:wellbeing@kwassui.ac.jp
+
+---
+
+[English Standard]
+All rights reserved. No part of this repository (including source code, images, and documentation) may be reproduced, distributed, modified, or used in any form without the prior written permission of the copyright owner.
+
+If you wish to use or reference this project, you must contact the author in advance.
+
+Contact:wellbeing@kwassui.ac.jp
